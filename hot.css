@@ -128,3 +128,13 @@ body{
 @keyframes sweepV2{0%{left:-40%;opacity:0}10%{opacity:1}55%{left:120%;opacity:1}65%,100%{left:120%;opacity:0}}
 @keyframes floatV2{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:.9}65%{opacity:.65}100%{opacity:0;transform:translate(2vw,-16vh) scale(1.3)}}
 @media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after,.mote{animation:none}}
+
+/* Soft signage lighting: hot drinks and cakes only. */
+[data-theme=hot],[data-theme=cake]{--tone:#e8cba2}
+[data-theme=hot] .menu-image,[data-theme=cake] .menu-image{filter:brightness(.91);animation:softReveal 1.8s ease-out both}
+@keyframes softReveal{from{opacity:.55;filter:brightness(.72)}to{opacity:1;filter:brightness(.91)}}
+[data-theme=hot] .ambient::before,[data-theme=cake] .ambient::before{border:2px solid rgba(255,215,145,.28);box-shadow:inset 0 0 2vw rgba(230,170,75,.14);animation:edgeGlow 6s ease-in-out infinite}
+[data-theme=hot] .ambient::after,[data-theme=cake] .ambient::after{background:linear-gradient(100deg,transparent,rgba(255,230,180,.07),transparent);animation:sweepV2 10s ease-in-out infinite}
+[data-theme=hot] .mote,[data-theme=cake] .mote{width:var(--size);height:var(--size);box-shadow:0 0 5px var(--tone);animation-name:softFloat}
+@keyframes softFloat{0%,100%{opacity:0;transform:translate(0,0)}25%{opacity:.38}70%{opacity:.25;transform:translate(1vw,-10vh)}}
+@media(prefers-reduced-motion:reduce){[data-theme=hot] .menu-image,[data-theme=cake] .menu-image,[data-theme=hot] .ambient::before,[data-theme=cake] .ambient::before,[data-theme=hot] .ambient::after,[data-theme=cake] .ambient::after{animation:none}}

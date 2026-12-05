@@ -17,6 +17,17 @@
      layer.appendChild(snowflake);
  }
  }
- var overlay=document.querySelector('.logo-overlay');
- if(overlay){setInterval(function(){overlay.classList.add('show');setTimeout(function(){overlay.classList.remove('show');},5000);},300000);}
+ var names = document.querySelectorAll('.row > span:first-child');
+ var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+ var next = 0;
+ var active;
+ function advance() {
+     if (active) active.classList.remove('featured-name');
+     if (motion.matches || document.hidden || !names.length) return;
+     active = names[next];
+     active.classList.add('featured-name');
+     next = (next + 1) % names.length;
+ }
+ advance();
+ window.setInterval(advance, 2300);
 })();

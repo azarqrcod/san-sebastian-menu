@@ -52,16 +52,16 @@ footer>span{position:absolute;left:0;max-width:29%;font-size:.9em}
 .cold{--left-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20158%20110%22%20fill%3D%22none%22%20stroke%3D%22%23674a39%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2277%22%20cy%3D%2297%22%20rx%3D%2266%22%20ry%3D%224%22%20fill%3D%22%23bca285%22%20opacity%3D%22.22%22%20stroke%3D%22none%22%2F%3E%3Cpath%20fill%3D%22%23d2c19d%22%20d%3D%22M49%2040h53l-8%2053H58z%22%2F%3E%3Cpath%20d%3D%22M53%2061q25-8%2045-1M78%2052l9-33%2013-7%22%2F%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2238%22%20r%3D%2213%22%2F%3E%3Cpath%20d%3D%22m41%2030%2017%2016m-2-18-14%2018%22%2F%3E%3C%2Fsvg%3E");--right-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20158%20110%22%20fill%3D%22none%22%20stroke%3D%22%23674a39%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2277%22%20cy%3D%2297%22%20rx%3D%2266%22%20ry%3D%224%22%20fill%3D%22%23bca285%22%20opacity%3D%22.22%22%20stroke%3D%22none%22%2F%3E%3Cpath%20fill%3D%22%23d7bbad%22%20d%3D%22M44%2041q0%2027%2025%2034v17H56v4h38v-4H80V75q25-10%2025-34z%22%2F%3E%3Cpath%20d%3D%22M53%2053q21-8%2044%200M72%2048l19-30%22%2F%3E%3Ccircle%20cx%3D%2293%22%20cy%3D%2220%22%20r%3D%226%22%2F%3E%3C%2Fsvg%3E")}
 .cake{--left-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20158%20110%22%20fill%3D%22none%22%20stroke%3D%22%23674a39%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2277%22%20cy%3D%2297%22%20rx%3D%2266%22%20ry%3D%224%22%20fill%3D%22%23bca285%22%20opacity%3D%22.22%22%20stroke%3D%22none%22%2F%3E%3Cpath%20fill%3D%22%23e1c4a0%22%20d%3D%22m25%2062%2056-23%2042%2017v34L26%2093z%22%2F%3E%3Cpath%20d%3D%22m26%2063%2096-7m-93%2020%2090-7M19%2097h112%22%2F%3E%3Cpath%20fill%3D%22%23b78270%22%20d%3D%22M75%2041q-13-10-3-15%207-5%2012%203%2012-6%2013%203%200%208-12%2011z%22%2F%3E%3C%2Fsvg%3E");--right-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20158%20110%22%20fill%3D%22none%22%20stroke%3D%22%23674a39%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2277%22%20cy%3D%2297%22%20rx%3D%2266%22%20ry%3D%224%22%20fill%3D%22%23bca285%22%20opacity%3D%22.22%22%20stroke%3D%22none%22%2F%3E%3Cpath%20d%3D%22M17%2079h112M37%2076q1-45%2038-47%2041%202%2042%2047z%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%2224%22%20r%3D%224%22%2F%3E%3Cpath%20fill%3D%22%23dac1a6%22%20d%3D%22M49%2073V58l25-9%2024%207v17z%22%2F%3E%3Cpath%20d%3D%22m51%2060%2046-3M71%2080v12l-16%205h43l-17-5V80%22%2F%3E%3C%2Fsvg%3E")}
 
-/* Warm paper and four sunset pools stay beneath the lettering. */
-.paper{
- background-color:#e4c995;
- background-image:radial-gradient(ellipse at 0% 0%,rgba(193,96,60,.55),transparent 37%),
- radial-gradient(ellipse at 100% 0%,rgba(212,124,80,.64),transparent 36%),
- radial-gradient(ellipse at 0% 100%,rgba(186,102,77,.53),transparent 35%),
- radial-gradient(ellipse at 100% 100%,rgba(219,136,54,.68),transparent 36%),
- linear-gradient(110deg,#e4cb9c,#f0ddb3 51%,#e6c997);
- color:#312317;
-}
+/* Pin each pool of sunset light to its own viewport corner. */
+.paper{background:linear-gradient(110deg,#e4cb9c,#f0ddb3 51%,#e6c997);color:#312317;isolation:isolate}
+.sunset-corners{position:fixed;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:-1;overflow:hidden}
+.sunset-corners i{position:absolute;width:43%;height:43%;background:radial-gradient(ellipse 100% 100% at 0 0,#bb5646 0%,#e58553 27%,rgba(244,165,86,.74) 50%,rgba(247,181,104,.28) 72%,rgba(247,181,104,0) 100%);background-size:71% 71%;background-repeat:no-repeat;animation:corner-breathe 9s ease-in-out infinite alternate}
+.sunset-corners i:nth-child(1){top:0;left:0}
+.sunset-corners i:nth-child(2){top:0;right:0;transform:scaleX(-1)}
+.sunset-corners i:nth-child(3){bottom:0;left:0;transform:scaleY(-1)}
+.sunset-corners i:nth-child(4){bottom:0;right:0;transform:scale(-1)}
+@keyframes corner-breathe{from{opacity:.9;background-size:67% 67%}to{opacity:1;background-size:71% 71%}}
+@media(prefers-reduced-motion:reduce){.sunset-corners i{animation:none}}
 .paper,.paper h1,.paper h2,.script,.brand,.brand small,footer,.row,.price,.desc{
  font-family:Arial,Helvetica,sans-serif;font-style:normal;font-weight:700;
 }

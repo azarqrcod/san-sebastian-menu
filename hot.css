@@ -106,7 +106,6 @@ body{
 .ambient{position:absolute;inset:0;pointer-events:none;overflow:hidden}
 .ambient::before{content:"";position:absolute;inset:0;border:2px solid rgba(255,215,145,.24);box-shadow:inset 0 0 2vw rgba(230,170,75,.18);animation:edgeGlow 8s ease-in-out infinite}
 .ambient::after{content:"";position:absolute;top:0;left:-30%;width:24%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,230,180,.09),transparent);transform:skewX(-18deg);animation:sweep 18s ease-in-out infinite}
-.mote{position:absolute;bottom:var(--bottom);left:var(--left);width:var(--size);height:var(--size);border-radius:50%;background:var(--tone);box-shadow:0 0 8px var(--tone);opacity:0;animation:floatMote var(--duration) linear infinite;animation-delay:var(--delay)}
 [data-theme=hot]{--tone:#ffd29a}
 [data-theme=cold]{--tone:#b9eaff}
 [data-theme=cake]{--tone:#ffe4bb}
@@ -115,8 +114,7 @@ body{
 @keyframes menuReveal{from{opacity:.3;filter:brightness(.7)}to{opacity:1;filter:brightness(1)}}
 @keyframes edgeGlow{0%,100%{opacity:.35}50%{opacity:.85}}
 @keyframes sweep{0%,65%{left:-35%;opacity:0}70%{opacity:1}90%{left:115%;opacity:1}100%{left:115%;opacity:0}}
-@keyframes floatMote{0%{opacity:0;transform:translate(0,0)}20%{opacity:.5}75%{opacity:.25}100%{opacity:0;transform:translate(1vw,-9vh)}}
-@media(prefers-reduced-motion:reduce){.menu-stage .menu-image,.ambient::before,.ambient::after,.mote{animation:none}.mote{display:none}}
+@media(prefers-reduced-motion:reduce){.menu-stage .menu-image,.ambient::before,.ambient::after{animation:none}}
 
 /* V2: more visible motion, with the menu text kept stationary. */
 .ambient::before{border:3px solid rgba(255,215,145,.65);box-shadow:inset 0 0 3vw rgba(230,170,75,.38);animation:edgeGlow 4s ease-in-out infinite}
@@ -124,10 +122,8 @@ body{
 [data-theme=cold] .ambient::after{background:linear-gradient(100deg,transparent,rgba(180,230,255,.24),transparent)}
 [data-theme=cold] .ambient::before{border-color:rgba(160,220,255,.7);box-shadow:inset 0 0 3vw rgba(150,220,255,.4)}
 [data-theme=cake] .ambient::before{box-shadow:inset 0 0 3vw rgba(255,208,120,.4)}
-.mote{width:calc(var(--size) * 1.8);height:calc(var(--size) * 1.8);box-shadow:0 0 12px 2px var(--tone);animation-name:floatV2}
 @keyframes sweepV2{0%{left:-40%;opacity:0}10%{opacity:1}55%{left:120%;opacity:1}65%,100%{left:120%;opacity:0}}
-@keyframes floatV2{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:.9}65%{opacity:.65}100%{opacity:0;transform:translate(2vw,-16vh) scale(1.3)}}
-@media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after,.mote{animation:none}}
+@media(prefers-reduced-motion:reduce){.ambient::before,.ambient::after{animation:none}}
 
 /* Soft signage lighting: all three menus. */
 [data-theme=hot],[data-theme=cake]{--tone:#e8cba2}
@@ -135,6 +131,29 @@ body{
 @keyframes softReveal{from{opacity:.55;filter:brightness(.72)}to{opacity:1;filter:brightness(.91)}}
 [data-theme=hot] .ambient::before,[data-theme=cake] .ambient::before{border:2px solid rgba(255,215,145,.28);box-shadow:inset 0 0 2vw rgba(230,170,75,.14);animation:edgeGlow 6s ease-in-out infinite}
 [data-theme=hot] .ambient::after,[data-theme=cake] .ambient::after{background:linear-gradient(100deg,transparent,rgba(255,230,180,.07),transparent);animation:sweepV2 10s ease-in-out infinite}
-[data-theme=hot] .mote,[data-theme=cake] .mote{width:var(--size);height:var(--size);box-shadow:0 0 5px var(--tone);animation-name:softFloat}
-@keyframes softFloat{0%,100%{opacity:0;transform:translate(0,0)}25%{opacity:.38}70%{opacity:.25;transform:translate(1vw,-10vh)}}
 @media(prefers-reduced-motion:reduce){[data-theme] .menu-image,[data-theme=hot] .ambient::before,[data-theme=cake] .ambient::before,[data-theme=hot] .ambient::after,[data-theme=cake] .ambient::after{animation:none}}
+
+.bubble {
+    position: absolute;
+    bottom: -3vh;
+    left: var(--left);
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    color: var(--tone);
+    border: 1px solid currentColor;
+    background: radial-gradient(circle at 30% 25%, rgba(255,255,255,.9) 4%, transparent 18%),
+                radial-gradient(circle at 40% 35%, transparent 48%, rgba(255,255,255,.25) 80%);
+    box-shadow: inset 0 -1px 2px currentColor;
+    animation: bubbleRise var(--duration) linear var(--delay) infinite;
+}
+@keyframes bubbleRise {
+    0% { opacity: 0; transform: translate(0,0) scale(.8); }
+    10% { opacity: .8; }
+    50% { transform: translate(var(--drift),-31vh) scale(1); }
+    78% { opacity: .65; }
+    100% { opacity: 0; transform: translate(0,-62vh) scale(1.08); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .bubble { display: none; animation: none; }
+}

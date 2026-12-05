@@ -135,7 +135,8 @@ body{
 
 .bubble {
     position: absolute;
-    bottom: -3vh;
+    bottom: 0;
+    margin-left: calc(var(--size) / -2);
     left: var(--left);
     width: var(--size);
     height: var(--size);
@@ -148,11 +149,11 @@ body{
     animation: bubbleRise var(--duration) linear var(--delay) infinite;
 }
 @keyframes bubbleRise {
-    0% { opacity: 0; transform: translate(0,0) scale(.8); }
-    10% { opacity: .8; }
-    50% { transform: translate(var(--drift),-31vh) scale(1); }
-    78% { opacity: .65; }
-    100% { opacity: 0; transform: translate(0,-62vh) scale(1.08); }
+    0% { opacity: 0; transform: translate(0,100%) scale(.85); }
+    8% { opacity: .42; }
+    50% { transform: translate(var(--drift),max(-50vh,-28.125vw)) scale(1); }
+    92% { opacity: .35; }
+    100% { opacity: 0; transform: translate(0,max(-100vh,-56.25vw)) scale(1.08); }
 }
 @media (prefers-reduced-motion: reduce) {
     .bubble { display: none; animation: none; }

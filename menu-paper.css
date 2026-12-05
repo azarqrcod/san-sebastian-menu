@@ -11,8 +11,12 @@ ul{list-style:none;padding:0;margin:0}li{padding:.49vh 0;border-bottom:1px solid
 .cold .row{font-size:1.48vw}.cake .row{font-size:1.42vw}.cake .desc,.cold .desc{font-size:1.04vw}
 footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #a49179;margin-top:1.5vh;min-height:5vh;font:italic 1.5vw Georgia,serif;color:#674d3b}
 
-.ambient{position:absolute;inset:0;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:0;left:var(--left);width:var(--size);height:var(--size);animation:fall var(--duration) linear var(--delay) infinite}
-@keyframes fall{0%{opacity:0;transform:translateY(-100%)}9%,90%{opacity:.95}50%{transform:translate(var(--drift),50vh) rotate(35deg)}100%{opacity:0;transform:translateY(100vh) rotate(75deg)}}
+.ambient{position:absolute;inset:0;pointer-events:none;overflow:hidden}.snowflake{position:absolute;top:0;left:var(--left);width:var(--size);height:var(--size);will-change:transform,opacity;animation:fall var(--duration) linear var(--delay) infinite}
+@keyframes fall{
+ 0%{opacity:0;transform:translate3d(0,-100%,0) rotate(0deg)}
+ 9%,90%{opacity:.95}
+ 100%{opacity:0;transform:translate3d(var(--drift),100vh,0) rotate(72deg)}
+}
 @media (orientation:landscape){
  .paper{padding:1.8vh 3.2vw 0}.script{font-size:2.9vw}h1{font-size:5.1vw}
  .columns{padding-top:1.55vh}.row{font-size:2.42vw;line-height:1.12}
@@ -60,7 +64,7 @@ footer>span{position:absolute;left:0;max-width:29%;font-size:.9em}
 .sunset-corners i:nth-child(2){top:0;right:0;transform:scaleX(-1)}
 .sunset-corners i:nth-child(3){bottom:0;left:0;transform:scaleY(-1)}
 .sunset-corners i:nth-child(4){bottom:0;right:0;transform:scale(-1)}
-@keyframes corner-breathe{from{opacity:.9;background-size:67% 67%}to{opacity:1;background-size:71% 71%}}
+@keyframes corner-breathe{from{opacity:.9}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.sunset-corners i{animation:none}}
 .paper,.paper h1,.paper h2,.script,.brand,.brand small,footer,.row,.price,.desc{
  font-family:Arial,Helvetica,sans-serif;font-style:normal;font-weight:700;

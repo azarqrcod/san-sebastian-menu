@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 140">
-<title>Willkommen! Ein winkender Gastgeber verbeugt sich.</title>
+<title>Willkommen! Eine Gastgeberin winkt und verbeugt sich.</title>
 <style>
 .torso{transform-origin:105px 92px;animation:bow 9s ease-in-out infinite}
 .hand{transform-origin:130px 71px;animation:wave 9s ease-in-out infinite}
@@ -17,5 +17,5 @@
 <path d="M96 69q-6 2-8 12l9 5 4-2-7-6 6-7" fill="#fff0d9"/>
 <path d="M114 65q3-4 7 0l10 4 2 4-6 3-13-5" fill="#fff0d9"/>
 <g class="hand"><path d="m127 71 1-13-3-4q-1-3 1-3l3 2-1-8q0-2 2-1l2 6 1-8q1-2 2 0v8l3-5q2-1 2 1l-2 8-4 5-1 13q-2 4-6-1z" fill="#efc49a"/></g>
-<path d="m99 58 1 7q5 5 10 0l-1-8" fill="#e2af85"/><path d="M93 45q0-12 12-12 12 0 12 13l-2 9q-3 9-13 8-9-1-9-12l-3-1 3-4z" fill="#efc49a"/><path d="M92 47q-5-9 3-15 9-8 18 0 9 1 6 16l-5 4-2-11q-10 4-19 0z" fill="#51362c"/>
-<path d="M96 49h1m8-1h1m-9 7q4 4 8 0" fill="none"/></g></g></svg>
+<path fill="#51362c" d="M111 38q3-11 13-9 10 3 6 13-2 5-9 5l-3 10-5-3z"/><path fill="#c78354" d="m115 34 3-2 6 11-4 2z"/><path d="m99 58 1 7q5 5 10 0l-1-8" fill="#e2af85"/><path d="M93 45q0-12 12-12 12 0 12 13l-2 9q-3 9-13 8-9-1-9-12l-3-1 3-4z" fill="#efc49a"/><path d="M91 46q-2-18 12-18 18-2 18 16l-2 13-6 2 1-13q-4-3-7-8-4 8-16 8z" fill="#51362c"/>
+<path d="M96 49h1m8-1h1m-9 7q4 4 8 0" fill="none"/><circle cx="115" cy="53" r="1.8" fill="#e7bc6c" stroke-width="1"/></g></g></svg>

@@ -7,7 +7,19 @@
  var stage=document.createElement('div');stage.className='menu-stage';stage.setAttribute('data-theme',theme);
  img.parentNode.insertBefore(stage,img);stage.appendChild(img);
  var layer=document.createElement('div');layer.className='ambient';layer.setAttribute('aria-hidden','true');stage.appendChild(layer);
- for(var i=0;i<(theme==='cold'?18:28);i++){var p=document.createElement('i');p.className='mote';p.style.setProperty('--left',((i%2===0?2:91)+(i*7%7))+'%');p.style.setProperty('--bottom',(4+i*13%82)+'%');p.style.setProperty('--size',(2+i%3)+'px');p.style.setProperty('--duration',(7+i%6)+'s');p.style.setProperty('--delay',(-i*.83)+'s');layer.appendChild(p);}
+ var bubbleCount = 44;
+ for (var i = 0; i < bubbleCount; i++) {
+     var bubble = document.createElement('i');
+     var lane = (i * 13 % 22) / 22 * 5 + 0.6;
+     var duration = 3.8 + (i % 7) * 0.35;
+     bubble.className = 'bubble';
+     bubble.style.setProperty('--left', (i % 2 ? 98 - lane : lane) + '%');
+     bubble.style.setProperty('--size', (0.55 + (i % 5) * 0.19) + 'vw');
+     bubble.style.setProperty('--duration', duration + 's');
+     bubble.style.setProperty('--delay', -(i * 17 % bubbleCount) / bubbleCount * duration + 's');
+     bubble.style.setProperty('--drift', (i % 2 ? -0.55 : 0.55) + 'vw');
+     layer.appendChild(bubble);
+ }
  }
  }
  var overlay=document.querySelector('.logo-overlay');

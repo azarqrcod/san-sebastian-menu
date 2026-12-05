@@ -73,3 +73,8 @@ footer>span{position:absolute;left:0;max-width:29%;font-size:.9em}
 .ambient{z-index:0}.paper header{position:relative;z-index:1}
 @media (orientation:landscape){.row,.cold .row,.cake .row{column-gap:.70em}.vignette{height:16vh}}
 @media(prefers-reduced-motion:reduce){.featured-name{animation:none}}
+
+/* Keep the greeting inside the illustration strip. */
+footer .welcome-host{position:absolute;right:1vw;bottom:0;height:100%;max-height:19vh;width:16vw;object-fit:contain;object-position:right bottom;z-index:1;pointer-events:none}
+@media (orientation:landscape){footer::after{right:17%;width:18%}}
+@media (orientation:portrait){footer .welcome-host{width:26%;max-height:20vw}footer .vignette{margin-right:22%;width:43%}}

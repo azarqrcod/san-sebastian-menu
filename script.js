@@ -7,7 +7,7 @@
  var stage=document.createElement('div');stage.className='menu-stage';stage.setAttribute('data-theme',theme);
  img.parentNode.insertBefore(stage,img);stage.appendChild(img);
  var layer=document.createElement('div');layer.className='ambient';layer.setAttribute('aria-hidden','true');stage.appendChild(layer);
- var bubbleCount = 24;
+ var bubbleCount = 12;
  for (var i = 0; i < bubbleCount; i++) {
      var bubble = document.createElement('i');
      var position = (i + 0.5) * 100 / bubbleCount;
